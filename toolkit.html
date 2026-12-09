@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Course development toolkit · Yi Jin</title>
-<meta name="description" content="The 14 AI skills Yi Jin built for course development, from Brightspace page building to captions and SCORM packaging, with three free downloads.">
-<meta name="claude:search" content="Toolkit page in an instructional designer's portfolio listing 14 AI agent skills for course development, grouped into course production, interactivity and media, assessment, and quality and delivery, with three free downloadable skills: accessible interactions, quiz to Brightspace CSV, and APA 7 references. Navy and warm paper with serif headings.">
+<meta name="description" content="Ten AI skills Yi Jin built for course development, from accessible interactions to captions and SCORM packaging, with three free downloads.">
+<meta name="claude:search" content="Toolkit page in an instructional designer's portfolio listing 10 AI agent skills for course development, grouped into interactivity and media, assessment, and quality and delivery, with three free downloadable skills: accessible interactions, quiz to Brightspace CSV, and APA 7 references. Navy and warm paper with serif headings.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -16,7 +16,8 @@
 .dl li{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:1.5rem;display:flex;flex-direction:column;gap:.75rem}
 .dl h3{font-size:1.5rem}
 .dl p{margin:0;color:var(--muted);font-size:.97rem}
-.dl .row{margin-top:auto;gap:.75rem}
+.dl .row{margin-top:auto;padding-top:.5rem}
+.dl p a{color:var(--accent);font-weight:500}
 @media(max-width:900px){.dl{grid-template-columns:minmax(0,1fr)}}
 .kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 3rem;margin-top:1.5rem}
 @media(max-width:820px){.kit{grid-template-columns:minmax(0,1fr)}}
@@ -31,13 +32,13 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-<header class="top"><nav class="wrap" aria-label="Main"><a class="brand" href="index.html">Yi Jin</a><a class="l" href="index.html#work">Portfolio</a><a class="l" href="toolkit.html" aria-current="page">Toolkit</a><a class="l" href="index.html#about">About</a><a class="l" href="index.html#contact">Contact</a></nav></header>
+<header class="top"><nav class="wrap" aria-label="Main"><a class="brand" href="index.html">Yi Jin</a><a class="l" href="index.html#work">Portfolio</a><a class="l" href="toolkit.html" aria-current="page">Toolkit</a><a class="l" href="index.html#about">About</a><a class="l" href="index.html#contact">Contact</a><a class="l" href="downloads/Yi_Jin_Resume.pdf" target="_blank" rel="noopener">Résumé<span class="sr-only"> (PDF, opens in a new tab)</span></a></nav></header>
 
 <main id="main" tabindex="-1">
 <section class="hero" aria-labelledby="page-title"><div class="wrap narrow">
   <span class="kicker mono">Toolkit · AI skills for course development</span>
   <h1 id="page-title">The tools behind the <em>work</em></h1>
-  <p class="lede">I build my own AI agent skills: reusable, step-by-step instructions and scripts that make each part of course production faster and more consistent. Here are 14 of them. Three are free to download.</p>
+  <p class="lede">I build my own AI agent skills: reusable, step-by-step instructions and scripts that make each part of course production faster and more consistent. Here are 10 of them. Three are free to download.</p>
 </div></section>
 
 <section class="sec" aria-labelledby="free"><div class="wrap">
@@ -45,8 +46,8 @@
   <h2 id="free">Take these and use them</h2>
   <p style="max-width:66ch">Each download is a folder with a <code>SKILL.md</code> and any scripts or templates it needs. Add it as a skill in Claude, or simply read the instructions and use the files on their own. They are written fresh for sharing and contain no client material.</p>
   <ul class="dl">
-    <li><h3>Accessible interactions</h3><p>Flip cards, accordion, timeline, self-check, sorting and a branching scenario in plain HTML, CSS and JavaScript. Keyboard and screen-reader friendly, with no libraries.</p>
-      <div class="row"><a class="btn" href="downloads/accessible-interactions.zip" download>Download skill <span class="sr-only">accessible interactions, </span>(.zip, 7 KB)</a><a class="btn ghost" href="downloads/accessible-interactions-demo.html" target="_blank" rel="noopener">Try the demo<span class="sr-only"> (opens in a new tab)</span></a></div></li>
+    <li><h3>Accessible interactions</h3><p>Flip cards, accordion, timeline, self-check, sorting and a branching scenario in plain HTML, CSS and JavaScript. Keyboard and screen-reader friendly, with no libraries. <a href="downloads/accessible-interactions-demo.html" target="_blank" rel="noopener">Try the demo<span class="sr-only"> (opens in a new tab)</span> ↗</a></p>
+      <div class="row"><a class="btn" href="downloads/accessible-interactions.zip" download>Download skill <span class="sr-only">accessible interactions, </span>(.zip, 7 KB)</a></div></li>
     <li><h3>Quiz to Brightspace CSV</h3><p>Write questions in plain text, run one script, and get a Brightspace question-import file: multiple choice, multiple select, true/false, short answer and written response.</p>
       <div class="row"><a class="btn" href="downloads/quiz-to-brightspace-csv.zip" download>Download skill <span class="sr-only">quiz to Brightspace CSV, </span>(.zip, 4 KB)</a></div></li>
     <li><h3>APA 7 references</h3><p>Checks and reformats in-text citations and reference lists for course pages, including web pages, videos, reports, Canadian legislation and generative AI tools.</p>
@@ -56,15 +57,9 @@
 
 <section class="sec paper" aria-labelledby="all"><div class="wrap">
   <p class="label mono">The full kit</p>
-  <h2 id="all">14 skills across the course lifecycle</h2>
-  <p style="max-width:66ch">The skills that produce course content are built around clients' own templates and materials, so they stay private. I'm happy to walk you through how they work in a call.</p>
+  <h2 id="all">10 skills across the course lifecycle</h2>
+  <p style="max-width:66ch">The private ones are built around clients' own templates and materials. I'm happy to walk you through how they work in a call.</p>
   <div class="kit">
-    <div><h3>Course production</h3><ul>
-      <li><b>Framework to Brightspace pages</b><em class="badge">Private</em><span>Turns an approved course design framework into Brightspace-ready overview, activity and schedule pages.</span></li>
-      <li><b>Micro-course builder</b><em class="badge">Private</em><span>Builds a complete micro-course in Brightspace from a model course: pages, quizzes, discussions, rubrics and release conditions.</span></li>
-      <li><b>PowerPoint to Rise 360</b><em class="badge">Private</em><span>Converts continuing-education decks into Rise 360 lessons in monthly batches, following a fixed set of layout and formatting rules.</span></li>
-      <li><b>Course page generator</b><em class="badge">Private</em><span>Generates consistent, template-based HTML course pages from structured content.</span></li>
-    </ul></div>
     <div><h3>Interactivity and media</h3><ul>
       <li><b>Accessible interactions</b><em class="badge free">Free</em><span>Six accessible components for course pages (download above).</span></li>
       <li><b>Narration sync for Rise 360</b><em class="badge">Private</em><span>Splits narration into per-step clips so what learners hear lines up with what's on screen.</span></li>
@@ -90,7 +85,7 @@
   <div class="row"><a class="btn" href="index.html#contact">Get in touch</a><a class="btn ghost" href="index.html#work">See the case studies</a></div>
 </div></section>
 </main>
-<footer><div class="wrap"><span>Yi Jin · Instructional design and eLearning development</span><span>Free downloads are offered as-is; test before using them in a live course. <a href="accessibility.html">Accessibility statement</a></span></div></footer>
+<footer><div class="wrap"><span>Yi Jin · Instructional design and eLearning development · <a href="https://www.linkedin.com/in/yijinelearning/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></span><span>Free downloads are offered as-is; test before using them in a live course. <a href="accessibility.html">Accessibility statement</a></span></div></footer>
 <script src="assets/site.js"></script>
 </body>
 </html>
