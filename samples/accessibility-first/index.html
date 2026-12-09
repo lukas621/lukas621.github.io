@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920">
+<title>Introduction to the Accessibility First Series</title>
+<link rel="stylesheet" href="css/course.css">
+<style>.welcome-logo{display:none}</style>
+</head>
+<body>
+<!-- ═══════ WELCOME DIALOG ═══════ -->
+<div class="welcome-overlay" id="welcomeOverlay" role="dialog" aria-modal="true" aria-label="Welcome — enter your name to begin">
+  <div class="welcome-card">
+    <img class="welcome-logo" src="assets/brand-logo-dark.png" alt="">
+    <div class="welcome-eyebrow">ACCESSIBILITY FIRST SERIES</div>
+    <h2>Introduction to the <span class="accent">Accessibility First Series</span></h2>
+    <p class="welcome-sub">Advancing Dignity, Inclusion, and Equitable Care</p>
+    <div class="welcome-fields">
+      <div class="welcome-field">
+        <label for="welcomeName">Your Name</label>
+        <input type="text" id="welcomeName" placeholder="Enter your full name" autocomplete="name">
+        <span class="error-msg">Please enter your name</span>
+      </div>
+      <div class="welcome-field">
+        <label for="welcomeRole">Your Role</label>
+        <input type="text" id="welcomeRole" placeholder="e.g. Nurse, Clerk, Physician, Manager" autocomplete="organization-title">
+        <span class="error-msg">Please enter your role</span>
+      </div>
+    </div>
+    <div class="welcome-buttons" id="welcomeButtons">
+      <button class="welcome-start-btn" id="welcomeStartBtn">BEGIN COURSE</button>
+      <button class="welcome-resume-btn" id="welcomeResumeBtn" style="display:none;">RESUME — SLIDE 2</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ SCREEN 1.1 ═══ -->
+<section class="slide s-title active" data-slide="1" data-screen="1.1">
+  <div class="left">
+    <div class="brandline">
+      <img class="logo" src="assets/brand-logo.png" alt="">
+      <span>ACCESSIBILITY FIRST SERIES</span>
+    </div>
+    <div>
+      <div class="guide-num" style="margin-bottom:28px;">INTRODUCTION &middot; ACCESSIBILITY FIRST SERIES</div>
+      <h1 style="margin-bottom:18px;">
+        Introduction to the <span style="color:var(--lilac)">Accessibility First Series</span>
+      </h1>
+      <div style="font-family:var(--font-head); font-size:23px; line-height:1.35; color:var(--lilac); margin-bottom:24px;">Advancing Dignity, Inclusion, and Equitable Care</div>
+      <div class="sub">Over the next 15 to 20 minutes you'll learn how this 18-guide series works, why accessibility at the hospital is treated as a standard of care rather than a compliance exercise, and the two frameworks every guide will ask you to use.</div>
+    </div>
+    <div class="meta-row">
+      <div class="meta">Duration<b>15&ndash;20 min</b></div>
+      <div class="meta">Audience<b>All Hospital Staff</b></div>
+      <div class="meta">Version<b>v3.0 &middot; 2026</b></div>
+    </div>
+  </div>
+  <div class="right">
+    <div class="hero-photo"><img src="media/images/C01_S1.1_hero-welcome.jpg" alt="A diverse group of healthcare workers walking toward a hospital entrance, including a person using a power wheelchair and a person carrying a white cane."></div>
+    <div class="start-bar">
+      <div class="status">INTRODUCTION</div>
+      <button class="cta" onclick="goSlide(2)">Begin</button>
+    </div>
+  </div>
+<div class="slide-footer">
+  <div class="left">
+    <div class="tag">INTRODUCTION</div>
+    <div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div>
+  </div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(1 - 1)">‹</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">1 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(1 + 1)">›</button>
+  </div>
+</div>
+</section>
+<!-- ═══ SCREEN 1.2 ═══ -->
+<section class="slide" data-slide="2" data-screen="1.2">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand">
+    <img class="logo" src="assets/brand-logo.png" alt="">
+    <div class="sep" aria-hidden="true"></div>
+    <div class="ctx">ACCESSIBILITY FIRST</div>
+  </div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>Orientation</b></div>
+</div>
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 1.2 &middot; SERIES ORIENTATION</div>
+    <h1>How to Use This <span class="accent">Series</span></h1>
+    <div class="lede">18 connected guides that build from foundations to applied practice. Here is how to get the most from them.</div>
+  </div>
+  <div style="padding:36px 96px 0; display:grid; grid-template-columns:1fr 1fr; gap:56px;">
+    <div>
+      <div style="font-family:var(--font-head); font-size:13px; letter-spacing:3px; color:var(--cobalt); text-transform:uppercase; margin-bottom:16px;">WAYS TO USE THE GUIDES</div>
+      <ul style="list-style:none; padding:0; margin:0; font-size:20px; line-height:1.9; color:var(--ink);">
+        <li style="padding:8px 0; border-bottom:1px solid var(--neutral);">Self-directed learning</li>
+        <li style="padding:8px 0; border-bottom:1px solid var(--neutral);">Team learning sessions</li>
+        <li style="padding:8px 0; border-bottom:1px solid var(--neutral);">Leadership discussions</li>
+        <li style="padding:8px 0; border-bottom:1px solid var(--neutral);">Orientation &amp; onboarding</li>
+        <li style="padding:8px 0;">Policy &amp; practice development</li>
+      </ul>
+    </div>
+    <div>
+      <div style="font-family:var(--font-head); font-size:13px; letter-spacing:3px; color:var(--chartreuse); text-transform:uppercase; margin-bottom:16px;">EVERY GUIDE INCLUDES</div>
+      <ul style="list-style:none; padding:0; margin:0; font-size:20px; line-height:1.9; color:var(--ink);">
+        <li style="padding:8px 0; border-bottom:1px solid var(--neutral);">Core concepts</li>
+        <li style="padding:8px 0; border-bottom:1px solid var(--neutral);">Practical guidance</li>
+        <li style="padding:8px 0; border-bottom:1px solid var(--neutral);">Real-world scenarios</li>
+        <li style="padding:8px 0; border-bottom:1px solid var(--neutral);">Reflection questions</li>
+        <li style="padding:8px 0;">Resources for further learning</li>
+      </ul>
+    </div>
+  </div>
+  <div class="summary-bar" style="margin-top:28px;">
+    <div class="lbl">WHO IT IS FOR</div>
+    <p>Everyone at the hospital &mdash; administration, educators, environmental services, health care professionals, leaders, operations, patient relations, research, and security. Accessibility is a shared responsibility across roles. You are starting with Guide 1.</p>
+  </div>
+<div class="slide-footer">
+  <div class="left">
+    <div class="tag">INTRODUCTION</div>
+    <div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div>
+  </div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(2 - 1)">‹</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">2 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(2 + 1)">›</button>
+  </div>
+</div>
+</section>
+<!-- ═══ SCREEN 1.3 ═══ -->
+<section class="slide" data-slide="3" data-screen="1.3">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand"><img class="logo" src="assets/brand-logo.png" alt=""><div class="sep" aria-hidden="true"></div><div class="ctx">ACCESSIBILITY FIRST</div></div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>Orientation</b></div>
+</div>
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 1.3 &middot; AUDIENCE</div>
+    <h1>Who This Series <span class="accent">Is For</span></h1>
+    <div class="lede">Everyone at the hospital. Accessibility is not the responsibility of one office.</div>
+  </div>
+  <div class="assump-block" style="margin-top:26px;">
+    <div class="assump-lbl">WRITTEN FOR</div>
+    <ul class="assump-list"><li class="assump-chip">Administration</li><li class="assump-chip">Educators and Learners</li><li class="assump-chip">Environmental Services</li><li class="assump-chip">Health Care Professionals</li><li class="assump-chip">Leaders and Managers</li><li class="assump-chip">Operations</li><li class="assump-chip">Patient Relations</li><li class="assump-chip">Research</li><li class="assump-chip">Security</li></ul>
+  </div>
+  <div class="summary-bar" style="margin-top:26px;">
+    <div class="lbl">SHARED RESPONSIBILITY</div>
+    <p>A barrier is removed wherever it is found. Environmental services moving a bin that blocks a corridor removes a barrier. Someone in operations choosing an intake form with larger type removes a barrier. A barrier removed by any team matters as much as one removed at the bedside.</p>
+  </div>
+<div class="slide-footer">
+  <div class="left"><div class="tag">INTRODUCTION</div><div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div></div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(3 - 1)">&#8249;</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">3 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(3 + 1)">&#8250;</button>
+  </div>
+</div>
+</section>
+<!-- ═══ SCREEN 1.4 ═══ -->
+<section class="slide" data-slide="4" data-screen="1.4">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand">
+    <img class="logo" src="assets/brand-logo.png" alt="">
+    <div class="sep" aria-hidden="true"></div>
+    <div class="ctx">ACCESSIBILITY FIRST</div>
+  </div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>Orientation</b></div>
+</div>
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 1.4 · OBJECTIVES</div>
+    <h1>What You Will Learn</h1>
+    <div class="lede">By the end of this guide, you'll be able to do four things:</div>
+  </div>
+  <div class="obj-grid">
+    <div class="obj-card" tabindex="0">
+      <div class="num">01</div>
+      <div class="body">
+        <h3>Define disability through multiple lenses</h3>
+        <p>Distinguish between the medical, social, and human-rights models of disability.</p>
+      </div>
+    </div>
+    <div class="obj-card" tabindex="0">
+      <div class="num">02</div>
+      <div class="body">
+        <h3>Identify visible and invisible barriers</h3>
+        <p>Recognize the physical, sensory, attitudinal, communication, and systemic barriers a person may encounter at the hospital.</p>
+      </div>
+    </div>
+    <div class="obj-card featured" tabindex="0">
+      <div class="num">03</div>
+      <div class="body">
+        <h3>Apply the Accessibility in Practice model</h3>
+        <p>Use the four areas (Awareness, Communication, Environment, Response) to guide everyday decisions.</p>
+      </div>
+    </div>
+    <div class="obj-card" tabindex="0">
+      <div class="num">04</div>
+      <div class="body">
+        <h3>Use the 5-step Decision Path</h3>
+        <p>Pause and Assess, Listen, Apply, Adapt, and Seek Support when an accessibility need is identified.</p>
+      </div>
+    </div>
+  </div>
+<div class="slide-footer">
+  <div class="left">
+    <div class="tag">INTRODUCTION</div>
+    <div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div>
+  </div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(4 - 1)">‹</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">4 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(4 + 1)">›</button>
+  </div>
+</div>
+</section>
+<!-- ═══ SCREEN 2.1 ═══ -->
+<section class="slide" data-slide="5" data-screen="2.1">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand"><img class="logo" src="assets/brand-logo.png" alt=""><div class="sep" aria-hidden="true"></div><div class="ctx">ACCESSIBILITY FIRST</div></div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>Why Accessibility First</b></div>
+</div>
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 2.1 &middot; CONTEXT</div>
+    <h1>Our <span class="accent">Commitment</span></h1>
+  </div>
+  <div class="scen-grid" style="padding-top:22px;">
+    <div class="photo has-img" style="height:400px;">
+      <img src="media/images/C01_S2.1_commitment.jpg" alt="A hospital corridor at eye level, a staff member pausing to speak with a patient seated in a wheelchair, both at the same height">
+    </div>
+    <div>
+      <div class="scenario-box" style="border-left:6px solid var(--red);">
+        <div class="lbl">THE COMMITMENT</div>
+        <p style="font-size:22px; line-height:1.45;">Accessibility at the hospital is a commitment to making sure every person who comes through our doors &mdash; as a patient, a visitor, or a colleague &mdash; can participate fully, and with dignity.</p>
+      </div>
+      <p style="font-size:18px; line-height:1.55; margin-top:16px;">Accessibility is both a legal obligation and a core component of safe, equitable, person-centred care. It also means recognizing how historical and systemic factors shape who gets access and who does not.</p>
+      <div style="margin-top:16px; padding:14px 18px; background:var(--cobalt-bg); border-left:5px solid var(--cobalt);">
+        <div style="font-family:var(--font-head); font-size:12px; letter-spacing:2px; color:var(--cobalt); text-transform:uppercase; margin-bottom:6px;">INDIGENOUS PERSPECTIVES</div>
+        <p style="font-size:17px; line-height:1.5; margin:0;">This series integrates Indigenous perspectives and cultural safety throughout all guides, recognizing their foundational importance to accessibility in Canada. Guide 18 deepens that understanding.</p>
+      </div>
+    </div>
+  </div>
+  <div class="summary-bar" style="margin-top:20px;">
+    <div class="lbl">IN ONE LINE</div>
+    <p>This is not a checklist. It is a standard of care.</p>
+  </div>
+<div class="slide-footer">
+  <div class="left"><div class="tag">INTRODUCTION</div><div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div></div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(5 - 1)">&#8249;</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">5 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(5 + 1)">&#8250;</button>
+  </div>
+</div>
+</section>
+<!-- ═══ SCREEN 2.2 ═══ -->
+<section class="slide" data-slide="6" data-screen="2.2">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand">
+    <img class="logo" src="assets/brand-logo.png" alt="">
+    <div class="sep" aria-hidden="true"></div>
+    <div class="ctx">ACCESSIBILITY FIRST</div>
+  </div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>Why Accessibility First</b></div>
+</div>
+
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 2.2 · HEALTHCARE CONTEXT</div>
+    <h1>1 in 4 Canadians live with a <span class="accent">disability</span></h1>
+  </div>
+  <div class="why-grid">
+    <div class="photo has-img" style="height:540px;"><img src="media/images/C01_S2.2_context-barriers.jpg" alt="A young woman in a wheelchair reaching toward directional signs in a hospital corridor while a volunteer assists."></div>
+    <div class="why-body">
+      <div class="stat-block">
+        <div class="num">27%</div>
+        <div class="text"><b>Canadian Survey on Disability, 2022</b></div>
+      </div>
+      <p data-source="statcan-csd-2022">More than 27% of Canadians aged 15 and older &mdash; 8.0 million people &mdash; have at least one disability. In Ontario, it is 28% (Statistics Canada, 2023).</p>
+      <p>That means more than one in four people who come to the hospital for care may experience barriers. And many disabilities are non-visible.</p>
+      <div class="key-takeaway">
+        <div class="lbl">KEY TAKEAWAY</div>
+        <p>Disability is not rare — it is part of everyday life at the hospital. Accessible care is not optional; it is essential.</p>
+      </div>
+      <p class="ref-cite">Statistics Canada. (2023). <cite>Canadian Survey on Disability, 2017 to 2022</cite>. The Daily. <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/231201/dq231201b-eng.htm" target="_blank" rel="noopener">statcan.gc.ca</a></p>
+    </div>
+  </div>
+<div class="slide-footer">
+  <div class="left">
+    <div class="tag">INTRODUCTION</div>
+    <div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div>
+  </div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(6 - 1)">&#8249;</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">6 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(6 + 1)">&#8250;</button>
+  </div>
+</div>
+</section>
+<!-- ═══ SCREEN 2.3 ═══ -->
+<section class="slide" data-slide="7" data-screen="2.3">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand">
+    <img class="logo" src="assets/brand-logo.png" alt="">
+    <div class="sep" aria-hidden="true"></div>
+    <div class="ctx">ACCESSIBILITY FIRST</div>
+  </div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>Why Accessibility First</b></div>
+</div>
+
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 2.3 · IMPACT</div>
+    <h1>Impact: <span class="accent">Missed Care</span></h1>
+  </div>
+  <div class="why-grid">
+    <div class="photo has-img" style="height:540px;"><img src="media/images/C01_S2.3_impact-missed-care.jpg" alt="An empty hospital waiting area with a self-check-in kiosk mounted too high for wheelchair users, hard plastic chairs without armrests, and a small-print sign on the wall."></div>
+    <div class="why-body">
+      <p>Patients avoid appointments because booking systems are unusable, entrances are inaccessible, or intake forms create barriers before care even begins.</p>
+      <p>Healthcare systems were often designed without disability in mind — narrow doorways, small print on forms, phone-only booking, waiting rooms with no seating options.</p>
+      <div class="key-takeaway">
+        <div class="lbl">KEY TAKEAWAY</div>
+        <p>Every missed appointment is a missed diagnosis.</p>
+      </div>
+    </div>
+  </div>
+<div class="slide-footer">
+  <div class="left">
+    <div class="tag">INTRODUCTION</div>
+    <div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div>
+  </div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(7 - 1)">&#8249;</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">7 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(7 + 1)">&#8250;</button>
+  </div>
+</div>
+</section>
+<!-- ═══ SCREEN 2.4 ═══ -->
+<section class="slide" data-slide="8" data-screen="2.4">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand">
+    <img class="logo" src="assets/brand-logo.png" alt="">
+    <div class="sep" aria-hidden="true"></div>
+    <div class="ctx">ACCESSIBILITY FIRST</div>
+  </div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>Why Accessibility First</b></div>
+</div>
+
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 2.4 · IMPACT</div>
+    <h1>Impact: <span style="color:var(--cobalt);">Communication Gap</span></h1>
+  </div>
+  <div class="why-grid">
+    <div class="photo has-img" style="height:540px;"><img src="media/images/C01_S2.4_impact-communication-gap.jpg" alt="A healthcare worker at a computer speaking over their shoulder while a patient with a hearing aid leans forward trying to follow the conversation."></div>
+    <div class="why-body">
+      <p>Misdiagnosis and inadequate treatment occur when communication barriers are not addressed — wrong assumptions about what a patient needs, speaking too quickly, or relying on written-only instructions.</p>
+      <p>A patient who cannot access information in their preferred format cannot participate fully in their own care.</p>
+      <div class="key-takeaway" style="border-left-color:var(--cobalt); background:var(--cobalt-bg);">
+        <div class="lbl" style="color:var(--cobalt);">KEY TAKEAWAY</div>
+        <p>Communication is care. If the message doesn't land, the care doesn't either.</p>
+      </div>
+    </div>
+  </div>
+<div class="slide-footer">
+  <div class="left">
+    <div class="tag">INTRODUCTION</div>
+    <div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div>
+  </div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(8 - 1)">&#8249;</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">8 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(8 + 1)">&#8250;</button>
+  </div>
+</div>
+</section>
+<!-- ═══ SCREEN 2.5 ═══ -->
+<section class="slide" data-slide="9" data-screen="2.5">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand">
+    <img class="logo" src="assets/brand-logo.png" alt="">
+    <div class="sep" aria-hidden="true"></div>
+    <div class="ctx">ACCESSIBILITY FIRST</div>
+  </div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>Why Accessibility First</b></div>
+</div>
+
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 2.5 · IMPACT</div>
+    <h1>Impact: <span style="color:var(--navy);">Avoidance</span></h1>
+  </div>
+  <div class="why-grid">
+    <div class="photo has-img" style="height:540px;"><img src="media/images/C01_S2.5_impact-avoidance.jpg" alt="A man in a wheelchair sitting on the sidewalk outside a hospital entrance, paused and looking toward the doors while others walk past without noticing."></div>
+    <div class="why-body">
+      <p>Patients delay or abandon care entirely because past experiences were inaccessible, dismissive, or dehumanizing. This is especially true for people who have experienced compounded barriers.</p>
+      <div style="margin-top:18px; border:1px solid var(--neutral); border-left:4px solid var(--chartreuse); padding:18px 22px; background:var(--chartreuse-bg);">
+        <div style="font-family:var(--font-head); font-size:14px; letter-spacing:3px; color:var(--chartreuse); text-transform:uppercase; margin-bottom:8px;">INDIGENOUS CONTEXT</div>
+        <p style="font-size:18px; line-height:1.45; color:#222; margin:0;">Indigenous peoples in Canada face compounded barriers — historical trauma, systemic racism, and geographic isolation intersect with disability to create unique challenges in accessing healthcare.</p>
+      </div>
+    </div>
+  </div>
+<div class="slide-footer">
+  <div class="left">
+    <div class="tag">INTRODUCTION</div>
+    <div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div>
+  </div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(9 - 1)">&#8249;</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">9 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(9 + 1)">&#8250;</button>
+  </div>
+</div>
+</section>
+<!-- ═══ SCREEN 3.1 ═══ -->
+<section class="slide" data-slide="10" data-screen="3.1">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand"><img class="logo" src="assets/brand-logo.png" alt=""><div class="sep" aria-hidden="true"></div><div class="ctx">ACCESSIBILITY FIRST</div></div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>The Shared Frameworks</b></div>
+</div>
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 3.1 &middot; PRINCIPLES</div>
+    <h1>The Five <span class="accent">Guiding Principles</span></h1>
+    <div class="lede">These five run through every guide in the series. Select each to read what it means.</div>
+  </div>
+  <div class="gp-block" style="margin-top:22px;">
+    <ul class="gp-list gp-stack">
+      <li class="gp-item">
+        <button type="button" class="gp-btn" id="gp-btn-1" aria-expanded="false" aria-controls="gp-desc-1" onclick="toggleRevealPanel(this)">
+          <span>Dignity</span><span class="gp-sign" aria-hidden="true"></span>
+        </button>
+        <p class="gp-desc" id="gp-desc-1" role="region" aria-labelledby="gp-btn-1">Every person should be treated with respect and dignity.<br><em style="color:var(--muted);font-size:14px;">In the guides: People First and Dignity: Ask, Listen, Act</em></p>
+      </li>
+      <li class="gp-item">
+        <button type="button" class="gp-btn" id="gp-btn-2" aria-expanded="false" aria-controls="gp-desc-2" onclick="toggleRevealPanel(this)">
+          <span>Independence</span><span class="gp-sign" aria-hidden="true"></span>
+        </button>
+        <p class="gp-desc" id="gp-desc-2" role="region" aria-labelledby="gp-btn-2">People with disabilities should be supported in maintaining independence wherever possible.<br><em style="color:var(--muted);font-size:14px;">In the guides: Independence and Autonomy</em></p>
+      </li>
+      <li class="gp-item">
+        <button type="button" class="gp-btn" id="gp-btn-3" aria-expanded="false" aria-controls="gp-desc-3" onclick="toggleRevealPanel(this)">
+          <span>Inclusion &amp; Participation</span><span class="gp-sign" aria-hidden="true"></span>
+        </button>
+        <p class="gp-desc" id="gp-desc-3" role="region" aria-labelledby="gp-btn-3">Patients, families, employees, and visitors with disabilities should be able to fully participate in healthcare environments.<br><em style="color:var(--muted);font-size:14px;">In the guides: Inclusion and Integration</em></p>
+      </li>
+      <li class="gp-item">
+        <button type="button" class="gp-btn" id="gp-btn-4" aria-expanded="false" aria-controls="gp-desc-4" onclick="toggleRevealPanel(this)">
+          <span>Barrier Prevention &amp; Removal</span><span class="gp-sign" aria-hidden="true"></span>
+        </button>
+        <p class="gp-desc" id="gp-desc-4" role="region" aria-labelledby="gp-btn-4">Organizations should proactively identify and remove physical, communication, attitudinal, systemic, and technological barriers.<br><em style="color:var(--muted);font-size:14px;">In the guides: Proactive Barrier Prevention and Removal</em></p>
+      </li>
+      <li class="gp-item">
+        <button type="button" class="gp-btn" id="gp-btn-5" aria-expanded="false" aria-controls="gp-desc-5" onclick="toggleRevealPanel(this)">
+          <span>Equity &amp; Intersectionality</span><span class="gp-sign" aria-hidden="true"></span>
+        </button>
+        <p class="gp-desc" id="gp-desc-5" role="region" aria-labelledby="gp-btn-5">Disability experiences are shaped by intersecting identities such as age, culture, language, gender, and socioeconomic status.<br><em style="color:var(--muted);font-size:14px;">In the guides: Equity, Rights and Intersectionality</em></p>
+      </li>
+    </ul>
+  </div>
+  <div class="summary-bar" style="margin-top:18px;">
+    <div class="lbl">WHY LEARN THEM HERE</div>
+    <p>Every one of the eighteen guides applies these five principles to its own topic. Learning them once, here, means you will recognise them everywhere else.</p>
+  </div>
+<div class="slide-footer">
+  <div class="left"><div class="tag">INTRODUCTION</div><div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div></div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(10 - 1)">&#8249;</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">10 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(10 + 1)">&#8250;</button>
+  </div>
+</div>
+</section>
+<!-- ═══ SCREEN 3.2 ═══ -->
+<section class="slide" data-slide="11" data-screen="3.2">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand">
+    <img class="logo" src="assets/brand-logo.png" alt="">
+    <div class="sep" aria-hidden="true"></div>
+    <div class="ctx">ACCESSIBILITY FIRST</div>
+  </div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>The Shared Frameworks</b></div>
+</div>
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 3.2 · LEGAL CONTEXT</div>
+    <h1>The Frameworks Behind <span class="accent">Accessibility First</span></h1>
+    <div class="lede">Two laws and one design standard set the floor. Our commitment goes further.</div>
+  </div>
+  <div class="card-grid" style="grid-template-columns:repeat(3,1fr); padding-top:28px; align-items:start;">
+
+    <div class="g-card navy-top" tabindex="0">
+      <div class="g-head">
+        <div class="num" style="font-size:13px; letter-spacing:2px; width:auto; height:auto; border-radius:0; padding:4px 10px;">LAW</div>
+        <h3>AODA</h3>
+      </div>
+      <div class="g-body">
+        <p style="font-size:20px; font-weight:bold; margin-bottom:10px;">Accessibility for Ontarians with Disabilities Act</p>
+        <p>Ontario's accessibility law. The hospital must proactively prevent and remove barriers across five standards: customer service, employment, information and communications, transportation, and the built environment.</p>
+      </div>
+    </div>
+
+    <div class="g-card cobalt-top" tabindex="0">
+      <div class="g-head" style="background:var(--cobalt);">
+        <div class="num" style="font-size:13px; letter-spacing:2px; width:auto; height:auto; border-radius:0; padding:4px 10px;">LAW</div>
+        <h3>Ontario Human Rights Code</h3>
+      </div>
+      <div class="g-body">
+        <p style="font-size:20px; font-weight:bold; margin-bottom:10px;">The Duty to Accommodate</p>
+        <p>Ontario's human rights law &mdash; and the senior one, with primacy over other Ontario legislation including the AODA. It requires organizations to accommodate persons with disabilities to the point of undue hardship. Dignity, integration, and equal participation are the guiding principles.</p>
+      </div>
+    </div>
+
+    <div class="g-card red-top" tabindex="0">
+      <div class="g-head" style="background:var(--red);">
+        <div class="num" style="font-size:13px; letter-spacing:2px; width:auto; height:auto; border-radius:0; padding:4px 10px;">STANDARD</div>
+        <h3>CSA B651</h3>
+      </div>
+      <div class="g-body">
+        <p style="font-size:20px; font-weight:bold; margin-bottom:10px;">Accessible Design of the Built Environment</p>
+        <p>The Canadian standard for accessible design in buildings and spaces. Sets technical specifications for entrances, corridors, washrooms, signage, and more — to ensure physical environments work for everyone.</p>
+      </div>
+    </div>
+
+  </div>
+  <div class="summary-bar" style="margin-top:18px;">
+    <div class="lbl">BEYOND COMPLIANCE</div>
+    <p>Together these three set the floor. The five Guiding Principles that sit on top of them are on the next screen — designing care experiences that make every person feel seen, valued, and able to participate fully.</p>
+  </div>
+<div class="slide-footer">
+  <div class="left">
+    <div class="tag">INTRODUCTION</div>
+    <div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div>
+  </div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(11 - 1)">&#8249;</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">11 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(11 + 1)">&#8250;</button>
+  </div>
+</div>
+</section>
+<!-- ═══ SCREEN 3.3 ═══ -->
+<section class="slide" data-slide="12" data-screen="3.3">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand">
+    <img class="logo" src="assets/brand-logo.png" alt="">
+    <div class="sep" aria-hidden="true"></div>
+    <div class="ctx">ACCESSIBILITY FIRST</div>
+  </div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>The Shared Frameworks</b></div>
+</div>
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 3.3 · FRAMEWORK — 4 QUADRANTS</div>
+    <h1>The Accessibility in Practice <span class="accent">Model</span></h1>
+    <div class="lede">Four interconnected areas you can use in any situation — at a patient's bedside, at the front desk, in a team meeting, or when designing a new process.</div>
+  </div>
+  <div class="card-grid g4" style="padding-top:24px;">
+    <div class="g-card navy-top" tabindex="0">
+      <div class="g-head"><div class="num">01</div><h3>Awareness</h3></div>
+      <div class="g-body">Recognize that accessibility needs may not be visible. Be mindful of bias and systemic barriers.
+        <ul><li>Scan environments and forms.</li><li>Notice assistive devices.</li><li>Watch your own assumptions.</li></ul>
+      </div>
+      <div class="g-detail">Before you can act, you need to notice. Practice scanning your environment for barriers, and check your own assumptions about who has needs and what those needs might be.</div>
+    </div>
+    <div class="g-card cobalt-top" tabindex="0">
+      <div class="g-head" style="background:var(--cobalt);"><div class="num">02</div><h3>Communication</h3></div>
+      <div class="g-body">Listen, ask, adapt to individual needs and cultural context.
+        <ul><li>Ask about preferred format.</li><li>Speak to the patient, not the companion.</li><li>Slow down when needed.</li></ul>
+      </div>
+      <div class="g-detail">Communication is two-way. Always speak directly to the person with the disability — not to their companion. Ask how they prefer to receive information.</div>
+    </div>
+    <div class="g-card chart-top" tabindex="0">
+      <div class="g-head" style="background:var(--chartreuse);"><div class="num">03</div><h3>Environment</h3></div>
+      <div class="g-body">Ensure physical, sensory, and social spaces are accessible and safe.
+        <ul><li>Clear paths and seating.</li><li>Lighting and signage.</li><li>Quiet space if needed.</li></ul>
+      </div>
+      <div class="g-detail">The environment includes physical space, lighting, noise, signage, temperature, and social atmosphere. Many barriers are environmental and can be addressed without waiting for a request.</div>
+    </div>
+    <div class="g-card red-top" tabindex="0">
+      <div class="g-head" style="background:var(--red);"><div class="num">04</div><h3>Response</h3></div>
+      <div class="g-body">Take timely, respectful action to remove barriers.
+        <ul><li>Offer — don't impose — help.</li><li>Confirm what worked.</li><li>Update the chart or note.</li></ul>
+      </div>
+      <div class="g-detail">Response means acting on what you have noticed and heard. Offer support without imposing it. After, confirm the outcome and close the loop.</div>
+    </div>
+  </div>
+  <div class="summary-bar" style="margin-top:20px;">
+    <div class="lbl">SERIES FRAMEWORK</div>
+    <p>This model will appear in every guide in this series. The four areas work together — you might notice a barrier (awareness), ask the person how to help (communication), adjust the space (environment), and follow up (response).</p>
+  </div>
+<div class="slide-footer">
+  <div class="left">
+    <div class="tag">INTRODUCTION</div>
+    <div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div>
+  </div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(12 - 1)">‹</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">12 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(12 + 1)">›</button>
+  </div>
+</div>
+</section>
+<!-- ═══ SCREEN 3.4 ═══ -->
+<section class="slide" data-slide="13" data-screen="3.4">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand">
+    <img class="logo" src="assets/brand-logo.png" alt="">
+    <div class="sep" aria-hidden="true"></div>
+    <div class="ctx">ACCESSIBILITY FIRST</div>
+  </div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>The Shared Frameworks</b></div>
+</div>
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 3.4 &middot; FRAMEWORK &amp; PRACTICE</div>
+    <h1>The Accessibility <span class="accent">Decision Path</span></h1>
+    <div class="lede">When an accessibility question comes up &mdash; and it will &mdash; you need a practical approach. Four steps. Select each one to see what it asks of you; every example is taken directly from the series source.</div>
+  </div>
+  <div class="stepper">
+    <div class="stepper-rail" style="grid-template-columns:repeat(4,1fr);" role="list" aria-label="Accessibility Decision Path steps">
+      <div class="step active" role="listitem" aria-current="step" tabindex="0"
+           data-step-num="01" data-step-title="Pause and Assess" data-step-text="Consider whether a person may have accessibility needs. Look for environmental, communication, or procedural barriers. Ask how a policy or process might be affecting someone's access. Observing first is what prevents an assumption from becoming a decision.">
+        <div class="circle">1</div><div class="label">Pause &amp; Assess</div><div class="desc">Notice before you act</div>
+      </div>
+      <div class="step" role="listitem" tabindex="0"
+           data-step-num="02" data-step-title="Listen and Ask" data-step-text="Ask what assistance or accommodation would be helpful. Ask the questions accessibility legislation permits — and only those. Listen to the person's experience and preferences. Listening first keeps the response person-centred rather than procedure-centred.">
+        <div class="circle">2</div><div class="label">Listen &amp; Ask</div><div class="desc">Ask, then listen</div>
+      </div>
+      <div class="step" role="listitem" tabindex="0"
+           data-step-num="03" data-step-title="Apply and Adapt" data-step-text="Adjust communication methods. Modify a process or environment where feasible. Identify reasonable alternatives where a restriction genuinely applies.">
+        <div class="circle">3</div><div class="label">Apply &amp; Adapt</div><div class="desc">Adjust what you can</div>
+      </div>
+      <div class="step" role="listitem" tabindex="0"
+           data-step-num="04" data-step-title="Seek Support" data-step-text="A manager or supervisor. The equity office or accessibility resources. Patient relations or clinical leadership. Seeking support is not an admission of failure — it keeps decisions consistent across a hospital of thousands.">
+        <div class="circle">4</div><div class="label">Seek Support</div><div class="desc">Ask for help early</div>
+      </div>
+    </div>
+  </div>
+  <div class="step-detail">
+    <div class="marker">STEP<b>01</b></div>
+    <div class="content"><h3>Pause and Assess</h3><p>Consider whether a person may have accessibility needs. Look for environmental, communication, or procedural barriers. Observing first is what prevents an assumption from becoming a decision.</p></div>
+  </div>
+  <div class="summary-bar" style="margin-top:14px;">
+    <div class="lbl">SERIES TOOL</div>
+    <p>The path is not a script &mdash; it is a habit of pausing before acting. You will meet it again in every guide in this series, applied to different situations and different types of disability.</p>
+  </div>
+<div class="slide-footer">
+  <div class="left">
+    <div class="tag">INTRODUCTION</div>
+    <div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div>
+  </div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(13 - 1)">‹</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">13 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(13 + 1)">›</button>
+  </div>
+</div>
+</section>
+
+<!-- ═══ SCREEN 4.1 ═══ -->
+<section class="slide" data-slide="14" data-screen="4.1">
+<div class="topbar">
+  <button class="menu-btn" onclick="openMenu()" aria-label="Open course menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>MENU</button>
+  <div class="brand"><img class="logo" src="assets/brand-logo.png" alt=""><div class="sep" aria-hidden="true"></div><div class="ctx">ACCESSIBILITY FIRST</div></div>
+  <div class="crumbs">Introduction &middot; Accessibility First &rsaquo; <b>Check Your Understanding</b></div>
+</div>
+  <div class="title-block">
+    <div class="eyebrow">SCREEN 4.1 &middot; ASSESSMENT</div>
+    <h1>Knowledge Check <span class="accent">1</span></h1>
+    <div class="lede">Select the best answer. You have two attempts.</div>
+  </div>
+  <div class="kc-grid" style="padding:24px 96px 0;">
+    <div class="kc-question">
+      <div class="lbl">QUESTION</div>
+      <h2>Which of the five Guiding Principles is concerned with proactively identifying and removing physical, communication, attitudinal, systemic, and technological barriers?</h2>
+      <div class="kc-options" role="radiogroup" data-correct="B" data-qnum="kc1-1">
+        <div class="kc-opt" role="radio" aria-checked="false" tabindex="0" data-answer="A">
+          <div class="ltr">A</div><span>Independence</span><span class="mark">INCORRECT</span>
+        </div>
+        <div class="kc-opt" role="radio" aria-checked="false" tabindex="0" data-answer="B">
+          <div class="ltr">B</div><span>Barrier Prevention and Removal</span><span class="mark">CORRECT</span>
+        </div>
+        <div class="kc-opt" role="radio" aria-checked="false" tabindex="0" data-answer="C">
+          <div class="ltr">C</div><span>Equity and Intersectionality</span><span class="mark">INCORRECT</span>
+        </div>
+        <div class="kc-opt" role="radio" aria-checked="false" tabindex="0" data-answer="D">
+          <div class="ltr">D</div><span>Inclusion and Participation</span><span class="mark">INCORRECT</span>
+        </div>
+      </div>
+      <button class="submit-btn" disabled>SUBMIT ANSWER</button>
+    </div>
+    <div class="kc-feedback hidden" aria-live="polite" id="kc1-1Feedback">
+      <div class="head"><div class="icon">&#10003;</div>Feedback</div>
+      <div class="body"><p><b>Correct answer: B.</b> Barrier Prevention and Removal. The word that matters is <i>proactively</i> — before anyone has to ask.</p><p>The other four principles are all real, but only this one is about acting before a barrier is reported.</p></div>
+    </div>
+  </div>
+<div class="slide-footer">
+  <div class="left"><div class="tag">INTRODUCTION</div><div class="guide-label">INTRODUCTION TO THE ACCESSIBILITY FIRST SERIES</div></div>
+  <div class="slide-nav">
+    <button class="sn-btn prev" aria-label="Previous slide" onclick="goSlide(14 - 1)">&#8249;</button>
+    <div class="sn-label"><span class="sn-lbl-k">SLIDE</span><span class="sn-lbl-v">14 / 14</span></div>
+    <button class="sn-btn next" aria-label="Next slide" onclick="goSlide(14 + 1)">&#8250;</button>
+  </div>
+</div>
+</section>
+
+
+<!-- Background Music -->
+<audio id="bgmAudio" loop preload="auto" src="media/bgm/Path_to_Wellness.mp3"></audio>
+
+<!-- Side Menu Panel -->
+<div class="side-menu-scrim" onclick="closeMenu()"></div>
+<nav class="side-menu" role="navigation" aria-label="Course navigation menu">
+  <div class="sm-head">
+    <div class="row">
+      <div style="display:flex; align-items:center; gap:12px;">
+        <img src="assets/brand-logo.png" alt="" style="height:36px; width:auto;">
+        <div style="width:1px; height:26px; background:rgba(255,255,255,0.25);"></div>
+        <span style="font-family:var(--font-head); font-size:11px; letter-spacing:2px; color:rgba(255,255,255,0.85);">ACCESSIBILITY FIRST</span>
+      </div>
+      <button class="sm-close" onclick="closeMenu()" aria-label="Close course menu">✕</button>
+    </div>
+    <div style="margin-top:14px;">
+      <div class="sm-eyebrow">INTRODUCTION</div>
+      <div class="sm-title">Introduction to the Accessibility First Series</div>
+    </div>
+    <div class="sm-progress-row">
+      <div class="sm-progress"><div class="sm-progress-fill" style="width:0%"></div></div>
+      <span class="sm-progress-text">1 / 14</span>
+    </div>
+  </div>
+  <div class="sm-section">Course Screens</div>
+  <div class="sm-list"></div>
+  <div class="sm-foot">
+    <b>INTRODUCTION</b><br>
+    Introduction to the Accessibility First Series<br>
+    Accessibility First Series · Sample
+  </div>
+</nav>
+
+<!-- VO Controls & CC Bar -->
+<button class="vo-show-btn" id="voShowBtn" title="Show audio controls" aria-label="Show audio controls"></button>
+<div class="vo-controls" id="voControls">
+  <button class="vo-btn" id="voPlayBtn" title="Play / Pause voiceover" aria-label="Play or pause voiceover">
+    <svg id="voPlayIcon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
+    <svg id="voPauseIcon" viewBox="0 0 24 24" style="display:none" aria-hidden="true"><rect x="5" y="4" width="4" height="16"/><rect x="15" y="4" width="4" height="16"/></svg>
+  </button>
+  <div class="vo-vol-wrap">
+    <button class="vo-vol-btn" id="voVolBtn" title="Mute / Unmute" aria-label="Mute or unmute voiceover">
+      <svg id="voVolIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3z"/><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/><path d="M19 12c0 2.97-1.65 5.54-4 6.71v2.06c3.45-1.33 6-4.95 6-8.77s-2.55-7.44-6-8.77v2.06c2.35 1.17 4 3.74 4 6.71z"/></svg>
+      <svg id="voMuteIcon" viewBox="0 0 24 24" style="display:none" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3z"/><line x1="23" y1="9" x2="17" y2="15" stroke="#fff" stroke-width="2"/><line x1="17" y1="9" x2="23" y2="15" stroke="#fff" stroke-width="2"/></svg>
+    </button>
+    <div class="vo-vol-slider"><input type="range" id="voVolRange" min="0" max="100" value="80"></div>
+  </div>
+  <button class="vo-btn bgm-toggle muted" id="bgmToggle" title="Background Music" aria-label="Toggle background music">
+    <svg class="bgm-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55C7.79 13 6 14.79 6 17s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+    <svg class="bgm-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55C7.79 13 6 14.79 6 17s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" opacity="0.4"/><line x1="3" y1="3" x2="21" y2="21" stroke="#fff" stroke-width="2"/></svg>
+  </button>
+  <div class="vo-progress-wrap" id="voProgressWrap">
+    <div class="vo-progress-bg"><div class="vo-progress-fill" id="voProgressFill"></div></div>
+  </div>
+  <span class="vo-time" id="voTime">0:00 / 0:00</span>
+  <button class="vo-btn" id="voCCBtn" title="Toggle closed captions" aria-label="Toggle closed captions" style="font-family:var(--font-head);font-size:10px;letter-spacing:1px;color:#fff;width:auto;padding:0 8px;">CC</button>
+  <button class="vo-hide-btn" id="voHideBtn" title="Hide controls" aria-label="Hide audio controls">&times;</button>
+</div>
+<div class="cc-bar" id="ccBar" aria-live="polite" aria-atomic="true"></div>
+<audio id="voAudio" preload="auto"></audio>
+
+<!-- Screen reader announcements -->
+<div id="sr-announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+<script src="js/scormfunctions.js?v=3"></script>
+<script src="js/welcome-dialog.js?v=3"></script>
+<script src="js/navigation.js?v=3"></script>
+<script src="js/voiceover.js?v=3"></script>
+<script src="js/course-tracker.js?v=3"></script>
+<script src="js/bgm.js?v=3"></script>
+</body>
+</html>
