@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility First series case study · Yi Jin</title>
+<meta name="description" content="Case study: the introduction course of a 19-course accessibility series for hospital staff, from a 400-plus-page source to a 22-screen Storyline course, with a live sample.">
+<meta name="claude:search" content="Case study page for the introductory course of a hospital accessibility eLearning series: project details, overview, problem, solution, design process with real course screens, a live HTML5 sample of the first 14 screens, and completion rules. Part of an instructional designer's portfolio with an accessibility settings panel, navy and warm paper with serif headings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/a11y.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="top"><nav class="wrap" aria-label="Main"><a class="brand" href="index.html">Yi Jin</a><a class="l" href="index.html#work" aria-current="page">Portfolio</a><a class="l" href="toolkit.html">Toolkit</a><a class="l" href="index.html#about">About</a><a class="l" href="index.html#contact">Contact</a></nav></header>
+
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="page-title"><div class="wrap">
+  <a class="back mono" href="index.html#work">← Back to portfolio</a>
+  <span class="kicker mono">Case study · Articulate Storyline 360 · Course 01 of 19</span>
+  <h1 id="page-title">Accessibility First: the course that opens a <em>19-course</em> series</h1>
+  <p class="lede">A 22-screen introduction that gives every hospital staff member the why, the shared frameworks and one practical tool before they start the 18 guides that follow.</p>
+  <ul class="tags" aria-label="Skills and tools"><li>Storyline 360</li><li>Storyboarding</li><li>Curriculum design</li><li>WCAG 2.1 AA</li><li>SCORM 1.2</li></ul>
+  <div class="row" style="margin-top:1.5rem"><a class="btn" href="#live">Try the live sample</a></div>
+  <div class="frame" style="margin-top:2.5rem"><img src="img/af-1-title.jpg" alt="Course title screen: Introduction to the Accessibility First Series, Advancing Dignity, Inclusion, and Equitable Care. It lists 15 to 20 minutes, all hospital staff, version 3.0, and shows hospital staff walking into a building, including a person using a power wheelchair and a person using a white cane." width="1600" height="900"></div>
+</div></section>
+
+<section aria-label="Project details"><div class="wrap">
+  <dl class="details">
+    <div><dt>Client</dt><dd>A large academic hospital network</dd></div>
+    <div><dt>My role</dt><dd>Instructional designer: series structure, storyboards, narration scripts, review build</dd></div>
+    <div><dt>Audience</dt><dd>All staff, from front desk and security to clinicians, researchers and leaders</dd></div>
+    <div><dt>Tools</dt><dd>Articulate Storyline 360, SCORM 1.2, an HTML5 review build</dd></div>
+  </dl>
+</div></section>
+
+<section class="sec" aria-labelledby="ov"><div class="wrap narrow">
+  <p class="label mono">Overview</p>
+  <h2 id="ov">One source document, nineteen courses</h2>
+  <p>The organization had written a 400-plus-page accessibility source in 19 sections: a front-matter introduction and 18 guides on disability inclusion, accessible design and patient-centred care. I mapped it to a 19-course series, one course per section, so every course traces cleanly back to its source. This case study covers Course 01, the introduction every learner takes first.</p>
+  <h2 class="gap">The problem</h2>
+  <p>A series this long only works if learners understand where it is going and why it matters before they start. Without an introduction, each guide would have to re-explain the law, the core principles and the shared vocabulary, and accessibility would read as one more compliance checkbox.</p>
+  <h2 class="gap">The solution</h2>
+  <p>A 15 to 20 minute introduction in six sections: orientation, why accessibility matters, the shared frameworks, three knowledge checks, a map of the learning journey, and a personal action plan. Everything later guides depend on is taught once, here, and then reused.</p>
+</div></section>
+
+<section class="sec paper" aria-labelledby="proc"><div class="wrap">
+  <p class="label mono">The process</p>
+  <h2 id="proc">From source document to built course</h2>
+
+  <div class="step"><div><span class="n" aria-hidden="true">01</span><h3>Structure the whole series first</h3><p>Before designing a single screen, I mapped the 19-section source to 19 courses and grouped the 18 guides into three stages: Foundations, Understanding, and Applied Practice. Every screen has a stable ID that matches its Storyline scene and slide, so storyboards, narration scripts, images and captions can always be traced back to one screen.</p></div>
+    <figure><div class="frame"><img src="img/af-7-three-stages.jpg" alt="Screen titled Your Learning Journey, 18 Guides, Three Stages, with three expandable cards: Stage 1 Foundations, guides 1 to 3; Stage 2 Understanding, guides 4 to 9; Stage 3 Applied Practice, guides 10 to 18." loading="lazy" width="1600" height="900"></div><figcaption class="cap">The series map learners see in Course 01.</figcaption></figure></div>
+
+  <div class="step"><div><span class="n" aria-hidden="true">02</span><h3>Start with why it matters</h3><p>Section 2 makes the case with evidence and people rather than policy. One screen per impact (missed care, communication gaps, avoidance) pairs a short scenario with a one-line key takeaway, and the national disability statistic is cited on screen.</p></div>
+    <figure><div class="frame"><img src="img/af-2-one-in-four.jpg" alt="Screen titled 1 in 4 Canadians live with a disability. A large callout reads 27%, Canadian Survey on Disability 2022, next to a photo of a woman in a wheelchair reaching for an elevator button, with a key takeaway that disability is part of everyday life at the hospital." loading="lazy" width="1600" height="900"></div><figcaption class="cap">Evidence on screen, with its source cited.</figcaption></figure></div>
+
+  <div class="step"><div><span class="n" aria-hidden="true">03</span><h3>Teach the frameworks once</h3><p>The five guiding principles, the three standards behind the series (AODA, the Ontario Human Rights Code and CSA B651) and the four-part Accessibility in Practice model are taught here and only applied in later guides. Each is a short interaction: select a principle to read it, expand a quadrant to see what it looks like on shift.</p></div>
+    <div class="gal" role="region" aria-label="Framework screens">
+      <ul class="track" tabindex="0" aria-label="Framework screens, use left and right arrow keys to move">
+        <li><figure><div class="frame"><img src="img/af-4-model.jpg" alt="Screen titled The Accessibility in Practice Model: four coloured columns for Awareness, Communication, Environment and Response, each with a short definition and three everyday actions, plus a note that the four areas work together." loading="lazy" width="1600" height="900"></div><figcaption class="cap">The Accessibility in Practice model: four areas, one screen.</figcaption></figure></li>
+        <li><figure><div class="frame"><img src="img/af-3-principles.jpg" alt="Screen titled The Five Guiding Principles, with five expandable rows: Dignity; Independence; Inclusion and Participation; Barrier Prevention and Removal; and Equity and Intersectionality." loading="lazy" width="1600" height="900"></div><figcaption class="cap">Five principles, each opened by the learner.</figcaption></figure></li>
+      </ul>
+      <div class="gnav"><button type="button" data-prev aria-label="Previous screen">←</button><button type="button" data-next aria-label="Next screen">→</button><span class="mono" data-count></span></div>
+    </div></div>
+
+  <div class="step"><div><span class="n" aria-hidden="true">04</span><h3>Give learners one tool to keep</h3><p>The Accessibility Decision Path is four steps: pause and assess, listen and ask, apply and adapt, seek support. Learners step through it one stage at a time. It is a habit of pausing before acting, not a script, and it comes back in every guide.</p></div>
+    <figure><div class="frame"><img src="img/af-5-decision-path.jpg" alt="Screen titled The Accessibility Decision Path: four numbered circles labelled Pause and Assess, Listen and Ask, Apply and Adapt, and Seek Support. Step 1 is selected and its panel explains how to notice environmental, communication or procedural barriers." loading="lazy" width="1600" height="900"></div><figcaption class="cap">The decision path, one step at a time.</figcaption></figure></div>
+
+  <div class="step"><div><span class="n" aria-hidden="true">05</span><h3>Check understanding, then commit</h3><p>Three scenario-based knowledge checks, with two attempts each, test the principles, the model and the law. The course ends with My Action Plan: one thing to stop, start and continue doing, which learners save and download, then a certificate with their name.</p></div>
+    <div class="gal" role="region" aria-label="Assessment and action plan screens">
+      <ul class="track" tabindex="0" aria-label="Assessment and action plan screens, use left and right arrow keys to move">
+        <li><figure><div class="frame"><img src="img/af-6-knowledge-check.jpg" alt="Knowledge Check 1: a multiple-choice question asking which guiding principle is about proactively identifying and removing barriers, with four answer options and a Submit Answer button." loading="lazy" width="1600" height="900"></div><figcaption class="cap">Knowledge checks are short and scenario-based.</figcaption></figure></li>
+        <li><figure><div class="frame"><img src="img/af-8-action-plan.jpg" alt="My Action Plan screen with three text fields for one thing I will stop, start and continue doing, a Save My MAP button, and a link to download the action plan template." loading="lazy" width="1600" height="900"></div><figcaption class="cap">My Action Plan, saved and downloadable.</figcaption></figure></li>
+        <li><figure><div class="frame"><img src="img/af-9-journey-hub.jpg" alt="Screen titled Your Learning Journey: the 18 guides listed in three colour-coded stages, each one expandable to show what it covers." loading="lazy" width="1600" height="900"></div><figcaption class="cap">The learning journey hub previews all 18 guides.</figcaption></figure></li>
+      </ul>
+      <div class="gnav"><button type="button" data-prev aria-label="Previous screen">←</button><button type="button" data-next aria-label="Next screen">→</button><span class="mono" data-count></span></div>
+    </div>
+    <ul class="nums" aria-label="Course 01 at a glance"><li><b>22</b><span>screens in 6 sections</span></li><li><b>15–20</b><span>minutes</span></li><li><b>19</b><span>courses in the series</span></li></ul></div>
+
+  <div class="step"><div><span class="n" aria-hidden="true">06</span><h3>Accessible by design, not by retrofit</h3><p>An accessibility course has to model what it teaches. Labels and diagram text are live text rather than baked into images, so screen readers can read them and they can be translated. Every image has written alt text, and captions are generated from the approved narration scripts, so what learners hear and read always matches.</p></div></div>
+</div></section>
+
+<section class="sec live" id="live" aria-labelledby="live-title"><div class="wrap">
+  <p class="label mono">Try it</p>
+  <h2 id="live-title">Live sample: the first 14 screens</h2>
+  <p>This is the HTML5 review build I made so reviewers could click through the design before the Storyline build. It runs from the title screen through Knowledge Check 1, with the interactions working. Enter any name to begin. Narration is not recorded yet, and the organization's name and logo are removed.</p>
+  <div class="launch">
+    <div class="frame"><img src="img/af-1-title.jpg" alt="" loading="lazy" width="1600" height="900"></div>
+    <div>
+      <p>The sample opens in its own window. Select <strong>Exit sample</strong> at the top to close it and come back here.</p>
+      <p class="muted mono">About 5 MB. Best on a laptop or larger screen.</p>
+      <a class="btn" href="sample.html?s=accessibility-first" target="_blank" data-sample>Open the live sample<span class="sr-only"> (Accessibility First, Course 01, opens in a new window)</span> <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" aria-labelledby="res"><div class="wrap narrow">
+  <p class="label mono">Results</p>
+  <h2 id="res">Where it stands</h2>
+  <p>Course 01 is storyboarded, scripted and built in Storyline, with narration to be recorded from the approved scripts. Completion is earned, not clicked: learners must visit every screen, pass all three knowledge checks and submit their action plan. The guides that follow are in production on the same structure.</p>
+  <h2 class="gap">What I took away</h2>
+  <p>Getting the series structure right before designing screens saved the most time. Once the source sections, course numbers and screen IDs lined up, every later decision about a screen, an image or a script had one obvious home.</p>
+</div></section>
+
+<section class="sec cta" aria-labelledby="cta"><div class="wrap narrow">
+  <h2 id="cta">Want a walkthrough?</h2>
+  <p>I'm happy to take you through the storyboard and the Storyline build in a short call.</p>
+  <div class="row"><a class="btn" href="index.html#contact">Get in touch</a><a class="btn ghost" href="index.html#work">See all projects</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Yi Jin · Instructional design and eLearning development</span><span>Client logos and identifying details are blurred or removed. <a href="accessibility.html">Accessibility statement</a></span></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
