@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessible interactions: component library</title>
+<style>
+/* Theme: change these five values to match your LMS template */
+:root{--ink:#1D2433;--muted:#5A6272;--accent:#0D4F4F;--accent-ink:#FFFFFF;--soft:#F3F5F7;--line:#D5DAE1;--good:#1E6B3A;--bad:#A4262C;--focus:#0A5CFF}
+body{font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);max-width:52rem;margin:0 auto;padding:1.5rem}
+h1{font-size:1.75rem}h2{font-size:1.3rem;margin-top:2.5rem;border-bottom:2px solid var(--accent);padding-bottom:.25rem}
+button,select,summary{font:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.btn{background:var(--accent);color:var(--accent-ink);border:0;border-radius:4px;padding:.55rem 1.1rem;cursor:pointer}
+.btn.secondary{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.soft{background:var(--soft);border-radius:8px;padding:1rem 1.25rem}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.fb{margin-top:.75rem;padding:.75rem 1rem;border-left:4px solid var(--line);background:#fff}
+.fb.good{border-color:var(--good)}.fb.bad{border-color:var(--bad)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Flip cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(12rem,1fr));gap:1rem;list-style:none;padding:0}
+.card{width:100%;min-height:9rem;border:2px solid var(--accent);border-radius:8px;background:var(--accent);color:var(--accent-ink);padding:1rem;text-align:left;cursor:pointer}
+.card[aria-pressed="true"]{background:#fff;color:var(--ink)}
+.card .back{display:none}.card[aria-pressed="true"] .front{display:none}.card[aria-pressed="true"] .back{display:block}
+.card .hint{display:block;font-size:.8rem;opacity:.85;margin-top:.5rem}
+
+/* Accordion */
+details{border:1px solid var(--line);border-radius:6px;margin:.5rem 0;background:#fff}
+summary{cursor:pointer;padding:.75rem 1rem;font-weight:600}
+details>div{padding:0 1rem 1rem}
+
+/* Timeline */
+.tl [role=tablist]{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.tl [role=tab]{border:2px solid var(--accent);background:#fff;color:var(--accent);border-radius:999px;padding:.35rem .9rem;cursor:pointer}
+.tl [role=tab][aria-selected="true"]{background:var(--accent);color:var(--accent-ink)}
+
+/* Self-check, sorting, branching */
+fieldset{border:1px solid var(--line);border-radius:6px;padding:.75rem 1rem;margin:0 0 1rem}
+legend{font-weight:600;padding:0 .25rem}
+label{display:block;margin:.25rem 0}
+.sort-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
+.choices{display:grid;gap:.5rem}
+.choice{text-align:left;background:#fff;border:2px solid var(--line);border-radius:6px;padding:.65rem .9rem;cursor:pointer}
+.choice:hover{border-color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<h1>Accessible interactions</h1>
+<p>Each component works with a mouse, a keyboard and a screen reader, needs no external libraries, and keeps all text as live HTML. Copy one block (its HTML, plus the matching CSS and script section) into a page.</p>
+
+<!-- ============ 1. FLIP CARDS ============ -->
+<h2 id="flip-h">1. Flip cards</h2>
+<p>Select a card to reveal its definition. Select it again to flip it back.</p>
+<ul class="cards" aria-labelledby="flip-h">
+  <li><button type="button" class="card" aria-pressed="false"><span class="front"><strong>Machine learning</strong><span class="hint">Select to reveal</span></span><span class="back">Software that learns patterns from data to make predictions, instead of following hand-written rules.</span></button></li>
+  <li><button type="button" class="card" aria-pressed="false"><span class="front"><strong>Hallucination</strong><span class="hint">Select to reveal</span></span><span class="back">A confident, fluent answer from an AI tool that is false or unsupported.</span></button></li>
+  <li><button type="button" class="card" aria-pressed="false"><span class="front"><strong>Prompt</strong><span class="hint">Select to reveal</span></span><span class="back">The instruction and context you give an AI tool.</span></button></li>
+</ul>
+
+<!-- ============ 2. ACCORDION ============ -->
+<h2>2. Accordion</h2>
+<details><summary>Awareness</summary><div><p>Notice barriers that may not be visible.</p></div></details>
+<details><summary>Communication</summary><div><p>Listen, ask and adapt to how each person communicates.</p></div></details>
+
+<!-- ============ 3. TIMELINE (TABS) ============ -->
+<h2 id="tl-h">3. Timeline</h2>
+<div class="tl soft" data-timeline='[["1950","The question is asked","A paper proposes testing whether a machine can hold a conversation like a person."],["2012","Deep learning takes off","Neural networks trained on large datasets beat older methods at image recognition."],["2022","GenAI goes public","Chat-based generative AI tools reach the general public."]]'>
+  <div role="tablist" aria-labelledby="tl-h"></div>
+  <div role="tabpanel" tabindex="0" aria-live="polite"></div>
+</div>
+
+<!-- ============ 4. SELF-CHECK (NOT GRADED) ============ -->
+<h2>4. Self-check</h2>
+<form class="check soft" data-answer="b" data-right="Right. Statistics and citations are where fabrication usually appears." data-wrong="Not quite. Look again at which details an AI tool is most likely to invent.">
+  <fieldset><legend>Which part of an AI answer should you verify first?</legend>
+    <label><input type="radio" name="q1" value="a"> The formatting</label>
+    <label><input type="radio" name="q1" value="b"> Any statistic or citation</label>
+    <label><input type="radio" name="q1" value="c"> The tone</label>
+  </fieldset>
+  <button class="btn" type="submit">Check my answer</button> <button class="btn secondary" type="reset">Try again</button>
+  <div class="fb" role="status" hidden></div>
+</form>
+
+<!-- ============ 5. SORTING (keyboard-friendly alternative to drag and drop) ============ -->
+<h2>5. Sort it</h2>
+<form class="sort soft">
+  <p id="sort-instr">Choose the category for each example, then check your answers.</p>
+  <div class="sort-row"><span id="s1">A thermostat that turns on at 7:00 a.m.</span><select aria-labelledby="sort-instr s1" data-answer="rules"><option value="">Choose…</option><option value="rules">Rule-based</option><option value="ml">Machine learning</option><option value="gen">Generative AI</option></select></div>
+  <div class="sort-row"><span id="s2">A tool that drafts an email from three bullet points</span><select aria-labelledby="sort-instr s2" data-answer="gen"><option value="">Choose…</option><option value="rules">Rule-based</option><option value="ml">Machine learning</option><option value="gen">Generative AI</option></select></div>
+  <div class="sort-row"><span id="s3">A bank flagging unusual card spending</span><select aria-labelledby="sort-instr s3" data-answer="ml"><option value="">Choose…</option><option value="rules">Rule-based</option><option value="ml">Machine learning</option><option value="gen">Generative AI</option></select></div>
+  <p><button class="btn" type="submit">Check my answers</button></p>
+  <div class="fb" role="status" hidden></div>
+</form>
+
+<!-- ============ 6. BRANCHING SCENARIO ============ -->
+<h2 id="br-h">6. Branching scenario</h2>
+<div class="branch soft" aria-labelledby="br-h" data-start="d1" data-tree='{"d1":{"q":"You need to summarize 120 client comments by 4 p.m. How do you start?","opts":[{"t":"Paste everything into a free public chatbot.","fb":"Fast, but you shared clients&apos; personal details with an unapproved tool.","end":"Ending: privacy incident","cls":"bad"},{"t":"Remove names, then use the approved tool.","fb":"Good start: privacy protected.","next":"d2"}]},"d2":{"q":"The summary says most clients want evening hours. What next?","opts":[{"t":"Send it as is.","fb":"Only 22 of 120 comments mention hours. The headline was wrong.","end":"Ending: the wrong headline","cls":"bad"},{"t":"Spot-check the claim against the comments.","fb":"You catch the error and correct the summary before sending.","end":"Ending: accurate and on time","cls":"good"}]}}'>
+  <div class="step"></div>
+</div>
+</main>
+
+<script>
+/* 1. Flip cards */
+document.querySelectorAll('.card').forEach(function(c){c.addEventListener('click',function(){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true')})});
+
+/* 3. Timeline: arrow keys move between years (WAI-ARIA tabs pattern) */
+document.querySelectorAll('[data-timeline]').forEach(function(tl,k){
+  var ev=JSON.parse(tl.dataset.timeline),list=tl.querySelector('[role=tablist]'),panel=tl.querySelector('[role=tabpanel]');
+  panel.id='tlp'+k;
+  ev.forEach(function(e,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.id='tlt'+k+'-'+i;b.setAttribute('aria-controls',panel.id);b.textContent=e[0];b.addEventListener('click',function(){show(i)});list.appendChild(b)});
+  var tabs=list.querySelectorAll('[role=tab]');
+  function show(i){tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});panel.setAttribute('aria-labelledby',tabs[i].id);panel.innerHTML='<h3>'+ev[i][0]+': '+ev[i][1]+'</h3><p>'+ev[i][2]+'</p>'}
+  list.addEventListener('keydown',function(e){var i=[].indexOf.call(tabs,document.activeElement);if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;tabs[n].focus();show(n)}});
+  show(0);
+});
+
+/* 4. Self-check */
+document.querySelectorAll('form.check').forEach(function(f){
+  var fb=f.querySelector('.fb');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=(f.querySelector('input:checked')||{}).value;fb.hidden=false;
+    if(!v){fb.className='fb';fb.textContent='Choose an answer first.';return}
+    var ok=v===f.dataset.answer;fb.className='fb '+(ok?'good':'bad');fb.textContent=ok?f.dataset.right:f.dataset.wrong});
+  f.addEventListener('reset',function(){fb.hidden=true});
+});
+
+/* 5. Sorting */
+document.querySelectorAll('form.sort').forEach(function(f){
+  var fb=f.querySelector('.fb');
+  f.addEventListener('submit',function(e){e.preventDefault();var s=f.querySelectorAll('select'),r=0;s.forEach(function(x){if(x.value===x.dataset.answer)r++});
+    fb.hidden=false;fb.className='fb '+(r===s.length?'good':'bad');fb.textContent=r+' of '+s.length+' correct.'+(r===s.length?' Well done.':' Change any that look wrong and check again.')});
+});
+
+/* 6. Branching scenario */
+document.querySelectorAll('.branch').forEach(function(b){
+  var tree=JSON.parse(b.dataset.tree),step=b.querySelector('.step');
+  function render(id){var d=tree[id];step.innerHTML='';
+    var h=document.createElement('h3');h.tabIndex=-1;h.textContent=d.q;step.appendChild(h);
+    var c=document.createElement('div');c.className='choices';
+    d.opts.forEach(function(o){var bt=document.createElement('button');bt.type='button';bt.className='choice';bt.textContent=o.t;
+      bt.addEventListener('click',function(){var fb=document.createElement('div');fb.className='fb '+(o.cls||'good');fb.setAttribute('role','status');
+        c.querySelectorAll('button').forEach(function(x){x.disabled=true});
+        fb.innerHTML='<p>'+o.fb+'</p>';
+        var nx=document.createElement('button');nx.type='button';nx.className='btn';
+        if(o.next){nx.textContent='Continue';nx.onclick=function(){render(o.next)}}
+        else{fb.insertAdjacentHTML('afterbegin','<p><strong>'+o.end+'</strong></p>');nx.textContent='Start again';nx.onclick=function(){render(b.dataset.start)}}
+        fb.appendChild(nx);step.appendChild(fb);nx.focus()});
+      c.appendChild(bt)});
+    step.appendChild(c);if(id!==b.dataset.start)h.focus()}
+  render(b.dataset.start);
+});
+</script>
+</body>
+</html>
